@@ -1,0 +1,20 @@
+.crudContainer h3{
+    color: #10067F;
+}
+
+
+table.myTable thead th {
+    background-color: #10067F!important;
+    color: #FFFFFF !important;
+    border-color: #3803B5 !important; /* Matches the border to the background */
+}
+
+.btn-info{
+    background-color: #10067F !important;
+    color: #FFFFFF !important;
+    border-color:#10067F !important;
+}
+
+.btn-primary{
+    background-color: #10067F!important;
+}
